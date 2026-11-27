@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <title>Barangay Portal | Login</title>
+
+    <link rel="icon" href="assets/img/icon/barangay-icon.png">
+    <link rel="stylesheet" href="assets/css/login.css">
+    <meta name="theme-color" content="#7040a8">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Barangay">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="assets/img/pwa/icon-180.png">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <div class="login-card" id="loginCard">
+
+            <section class="login-left">
+
+                <div class="login-content">
+
+                    <div class="login-heading">
+                        <h1>Administrator</h1>
+                        <p class="subtitle">
+                            Sign in to access your barangay portal.
+                        </p>
+                    </div>
+
+                    <form id="loginForm">
+
+                        <div class="input-group">
+                            <input
+                                type="text"
+                                id="username"
+                                placeholder="Username"
+                                autocomplete="username"
+                                required
+                            >
+                        </div>
+
+                        <div class="input-group">
+                            <div class="password-wrapper">
+
+                                <input
+                                    type="password"
+                                    id="password"
+                                    placeholder="Password"
+                                    autocomplete="current-password"
+                                    required
+                                >
+
+                                <button type="button" id="togglePassword">
+                                    Show
+                                </button>
+
+                            </div>
+                        </div>
+
+                        <button type="submit" class="login-btn">
+                            Login
+                        </button>
+
+                        <p id="loginMessage" role="status" aria-live="polite"></p>
+
+                    </form>
+
+                    <p class="footer-text">
+                        © 2026 Barangay Information System
+                    </p>
+
+                </div>
+
+            </section>
+
+            <section class="login-right">
+
+                <svg
+                    class="panel-wave"
+                    viewBox="0 0 120 500"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M0 0
+                           H100
+                           C35 70, 105 145, 70 220
+                           C20 310, 120 385, 70 450
+                           C55 475, 80 490, 95 500
+                           H0 Z"
+                    />
+                </svg>
+
+                <div class="right-content">
+
+                    <div class="right-logo">
+                        <img
+                            src="assets/img/icon/barangay-icon.png"
+                            alt="Barangay Logo"
+                        >
+                    </div>
+
+                    <h2 id="welcomeText">WELCOME BACK!</h2>
+
+                    <div class="welcome-description">
+                        <p>
+                            Barangay Information
+                            Management System
+                        </p>
+
+                        <div class="right-divider"></div>
+
+                        <span>
+                            Serving the Community Through
+                            Digital Innovation
+                        </span>
+                    </div>
+
+                    <div class="loading-area" role="status" aria-live="polite">
+
+                        <div class="loading-spinner"></div>
+
+                        <p class="loading-text">
+                            Preparing your dashboard...
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="assets/js/login.js"></script>
+
+<script src="assets/js/pwa.js"></script>
+</body>
+</html>
