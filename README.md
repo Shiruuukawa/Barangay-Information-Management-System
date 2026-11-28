@@ -4,8 +4,8 @@
 [Access the Barangay System](https://shiruuukawa.github.io/Barangay-Information-Management-System/)
 
 Login Info :
-username - Kap Nino
-password - password
+- username - Kap Nino
+- password - password
 
 ## Description
 A web-based information management system for Barangay Pitipiwpiw Wiwiw, a fictional barangay in Cavite, Philippines.
